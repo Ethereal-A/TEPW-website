@@ -1,8 +1,8 @@
 import { BOOKING_URL } from './BookingButton';
 
 const services = [
-  { name: 'Driveway Cleaning', price: '$189' },
-  { name: 'Driveway + Sidewalk Combo', price: '$249' },
+  { name: 'Driveway Cleaning', price: '$69–$189' },
+  { name: 'Driveway + Sidewalk Combo', price: '$109–$249' },
   { name: 'Extended Concrete', price: '$299' },
   { name: 'Curb Appeal Package', price: '$429' },
   { name: 'House Soft Wash', price: 'Free Quote' },
@@ -17,7 +17,7 @@ export function ServicesCard() {
           Our Services
         </h2>
         <span className="text-[10px] font-bold text-brand-red uppercase tracking-widest shrink-0">
-          Flat Rate
+          Upfront Pricing
         </span>
       </div>
 
@@ -38,7 +38,8 @@ export function ServicesCard() {
       </div>
 
       <p className="text-xs text-gray-500 mt-6 leading-relaxed">
-        No water on site? Add{' '}
+        Concrete pricing scales with size &mdash; short 1&ndash;2 car driveways start at{' '}
+        <span className="font-bold text-brand-navy">$69</span>. No water on site? Add{' '}
         <span className="font-bold text-brand-navy">+$35</span> and we'll bring our own.{' '}
         <a
           href={BOOKING_URL}

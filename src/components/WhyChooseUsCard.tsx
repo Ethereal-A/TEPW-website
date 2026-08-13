@@ -15,7 +15,7 @@ const reasons = [
   },
   {
     title: 'LOCAL PRIDE',
-    desc: 'Family-owned and based right here in Sealy.'
+    desc: 'Family-owned and based right here in Bellville.'
   }
 ];
 

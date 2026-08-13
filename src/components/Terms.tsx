@@ -70,12 +70,14 @@ export function Terms() {
               within 7 days of service may incur a 5% late fee.
             </P>
             <P>
-              <strong>Pricing.</strong> Prices listed on our website and booking page are for
-              services performed under standard conditions and within published service
-              parameters (e.g., a standard 2-car driveway under 600 sq ft). Oversized
-              properties, heavy staining requiring multiple passes, or unusual conditions may
-              require an on-site re-quote before work begins. We'll always discuss pricing
-              changes with you before proceeding.
+              <strong>Pricing.</strong> Concrete cleaning is priced by the size of the area
+              being cleaned, which is why driveway and combo services are listed as a range.
+              Where you fall in that range is confirmed at booking based on the driveway size
+              you select, and the quoted price is what you pay for services performed under
+              standard conditions. Heavy staining requiring multiple passes, areas larger than
+              the range covers, or unusual conditions may require an on-site re-quote before
+              work begins. We will always discuss any pricing change with you before
+              proceeding, and you may decline and cancel at no charge at that point.
             </P>
             <P>
               <strong>Promotional pricing.</strong> Seasonal discounts and promo codes apply
@@ -240,10 +242,11 @@ export function Terms() {
           {/* Section: Service Area */}
           <Section title="9. Service Area">
             <P>
-              We currently serve Sealy, Katy, Brookshire, Fulshear, Simonton, Pattison, and
-              surrounding communities in Austin County and the greater Katy area. Service to
-              properties outside this area may be available upon request and may include
-              additional travel fees, which will be quoted before booking.
+              We currently serve Austin, Washington, and Waller counties and the greater Katy
+              area, including Bellville, Sealy, Brenham, Katy, Brookshire, Fulshear, Simonton,
+              Pattison, and surrounding communities. Service to properties outside this area
+              may be available upon request and may include additional travel fees, which will
+              be quoted before booking.
             </P>
           </Section>
 

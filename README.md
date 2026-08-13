@@ -3,7 +3,7 @@
 
   # Texas Express Power Washing
 
-  **Family-owned pressure washing serving Sealy, Katy, Brookshire, Fulshear, Simonton &amp; Pattison, TX**
+  **Family-owned pressure washing serving Austin, Washington &amp; Waller counties and the greater Katy area &mdash; Bellville, Sealy, Brenham, Katy, Brookshire, Fulshear, Simonton &amp; Pattison, TX**
 
   [txexpresspw.com](https://txexpresspw.com) &nbsp;·&nbsp; [Book Online](https://txexpresspw.setmore.com/) &nbsp;·&nbsp; 832-361-7856
 </div>

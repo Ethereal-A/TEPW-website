@@ -13,7 +13,7 @@ export function HeroCard() {
 
       <div className="relative z-10 max-w-2xl">
         <div className="inline-block bg-[#F0F4F8] text-[#c21c15] font-bold text-xs px-4 py-1.5 rounded-full uppercase tracking-widest mb-6">
-          Serving Sealy &amp; the Katy Area
+          Serving Austin, Washington &amp; Waller Counties
         </div>
         
         <h1 className="font-display text-5xl sm:text-6xl lg:text-[5rem] font-bold leading-[1.05] italic mb-6 text-brand-navy tracking-tight">

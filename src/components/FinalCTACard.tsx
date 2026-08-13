@@ -19,7 +19,7 @@ export function FinalCTACard() {
           <div className="flex items-start gap-3">
             <CheckCircle2 className="w-6 h-6 text-brand-light flex-shrink-0 mt-0.5" />
             <div>
-              <span className="font-bold">Upfront flat-rate pricing.</span>
+              <span className="font-bold">Upfront pricing, quoted before we start.</span>
               <span className="text-white/70"> No surprise charges, ever.</span>
             </div>
           </div>

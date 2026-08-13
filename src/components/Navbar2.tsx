@@ -27,7 +27,7 @@ export function Navbar2() {
       <div className="hidden md:flex items-center gap-5">
         <div className="text-right flex flex-col items-end">
           <span className="text-gray-400 font-bold text-[10px] uppercase tracking-widest">
-            Sealy &middot; Katy &middot; Brookshire
+            Austin &middot; Washington &middot; Waller Co.
           </span>
           <a
             href="tel:8323617856"
