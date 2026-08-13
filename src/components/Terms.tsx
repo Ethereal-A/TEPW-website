@@ -2,7 +2,7 @@ import { ArrowLeft } from 'lucide-react';
 import { BookingButton } from './BookingButton';
 
 // Update this date whenever you make material changes to the terms.
-const LAST_UPDATED = 'June 2026';
+const LAST_UPDATED = 'August 2026';
 
 export function Terms() {
   return (
@@ -18,9 +18,13 @@ export function Terms() {
             Back to Home
           </a>
           <div className="flex items-center gap-3">
-            <div className="bg-brand-navy text-white font-display font-black italic px-3 py-1 rounded text-2xl flex items-center tracking-tighter">
-              TEPW
-            </div>
+            <img
+              src="/images/logo-mark.png"
+              alt="Texas Express Power Washing"
+              width={512}
+              height={512}
+              className="h-10 w-10 shrink-0 object-contain"
+            />
           </div>
         </div>
 
@@ -74,10 +78,10 @@ export function Terms() {
               changes with you before proceeding.
             </P>
             <P>
-              <strong>Promotional pricing.</strong> Launch specials, seasonal discounts, and
-              promo codes apply only to services performed within the dates published for the
-              promotion. Bookings made during a promotion but scheduled outside the promotional
-              window may be re-quoted at standard rates.
+              <strong>Promotional pricing.</strong> Seasonal discounts and promo codes apply
+              only to services performed within the dates published for the promotion.
+              Bookings made during a promotion but scheduled outside the promotional window
+              may be re-quoted at standard rates.
             </P>
           </Section>
 
@@ -172,7 +176,7 @@ export function Terms() {
           {/* Section: Liability Limit */}
           <Section title="6. Limitation of Liability">
             <P>
-              To the maximum extent permitted by North Carolina law, TEPW's total liability
+              To the maximum extent permitted by Texas law, TEPW's total liability
               for any claim arising from our services — whether based in contract, tort,
               warranty, or any other theory — shall not exceed the amount paid by the customer
               for the specific service that gave rise to the claim.
@@ -236,10 +240,10 @@ export function Terms() {
           {/* Section: Service Area */}
           <Section title="9. Service Area">
             <P>
-              We currently serve Charlotte, North Carolina and surrounding areas within
-              approximately 20 miles of central Charlotte. Service to properties outside this
-              area may be available upon request and may include additional travel fees, which
-              will be quoted before booking.
+              We currently serve Sealy, Katy, Brookshire, Fulshear, Simonton, Pattison, and
+              surrounding communities in Austin County and the greater Katy area. Service to
+              properties outside this area may be available upon request and may include
+              additional travel fees, which will be quoted before booking.
             </P>
           </Section>
 
@@ -253,12 +257,12 @@ export function Terms() {
             </P>
             <P>
               <strong>Governing law.</strong> These terms are governed by the laws of the
-              State of North Carolina, without regard to conflict-of-law principles.
+              State of Texas, without regard to conflict-of-law principles.
             </P>
             <P>
               <strong>Venue.</strong> Any legal disputes that cannot be resolved through
               direct communication shall be brought in the state or federal courts located in
-              Mecklenburg County, North Carolina.
+              Austin County, Texas.
             </P>
             <P>
               <strong>Informal resolution.</strong> Before either party initiates a lawsuit,

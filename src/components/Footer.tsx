@@ -30,7 +30,7 @@ export function Footer() {
         </div>
 
         <p className="text-xs">
-          &copy; {new Date().getFullYear()} Texas Express Power Washing. Charlotte, NC.
+          &copy; {new Date().getFullYear()} Texas Express Power Washing. Sealy, TX.
         </p>
       </div>
     </footer>

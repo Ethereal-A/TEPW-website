@@ -13,12 +13,12 @@ export function HeroCard() {
 
       <div className="relative z-10 max-w-2xl">
         <div className="inline-block bg-[#F0F4F8] text-[#c21c15] font-bold text-xs px-4 py-1.5 rounded-full uppercase tracking-widest mb-6">
-          Summer Exclusive: Charlotte, NC
+          Serving Sealy &amp; the Katy Area
         </div>
         
         <h1 className="font-display text-5xl sm:text-6xl lg:text-[5rem] font-bold leading-[1.05] italic mb-6 text-brand-navy tracking-tight">
-          Texas Grit. Charlotte Shine.<br />
-          <span className="text-[#1c1c1f]">The Ultimate Home Refresh.</span>
+          From Gulf Coast Grime.<br />
+          <span className="text-[#1c1c1f]">To Texas Shine.</span>
         </h1>
         
         <p className="text-gray-600 text-lg mb-10 leading-relaxed max-w-xl">

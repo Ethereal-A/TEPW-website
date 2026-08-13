@@ -1,20 +1,81 @@
 <div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+  <img src="public/images/logo-mark.png" alt="Texas Express Power Washing" width="120" />
+
+  # Texas Express Power Washing
+
+  **Family-owned pressure washing serving Sealy, Katy, Brookshire, Fulshear, Simonton &amp; Pattison, TX**
+
+  [txexpresspw.com](https://txexpresspw.com) &nbsp;·&nbsp; [Book Online](https://txexpresspw.setmore.com/) &nbsp;·&nbsp; 832-361-7856
 </div>
 
-# Run and deploy your AI Studio app
+---
 
-This contains everything you need to run your app locally.
+Marketing site for Texas Express Power Washing. Single-page bento-grid layout with a
+separate terms page, built to hand visitors off to Setmore for booking.
 
-View your app in AI Studio: https://ai.studio/apps/309374a0-c93a-4ca0-9851-afbed8122d53
+## Tech stack
 
-## Run Locally
+| | |
+|---|---|
+| Build | Vite 6 |
+| UI | React 19 + TypeScript |
+| Styling | Tailwind CSS v4 (theme tokens in `src/index.css`) |
+| Animation | Framer Motion (`motion/react`) |
+| Icons | Lucide React |
+| Hosting | Vercel, auto-deployed from `main` |
+| Booking | Setmore |
 
-**Prerequisites:**  Node.js
+## Run locally
 
+**Prerequisites:** Node.js 18+
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```bash
+npm install
+npm run dev      # dev server with hot reload
+npm run build    # production build to dist/
+npm run preview  # serve the production build locally
+```
+
+No environment variables or API keys are required.
+
+## Project structure
+
+```
+public/images/          Logo, favicons, before/after photos
+src/App.tsx             Layout + pathname routing ("/" and "/terms")
+src/index.css           Tailwind v4 theme tokens (brand colors, fonts)
+src/components/
+  BookingButton.tsx     Shared CTA — exports BOOKING_URL
+  Navbar2.tsx           Header: logo, service area, phone, Book Now
+  HeroCard.tsx          Headline + primary CTA
+  WhyChooseUsCard.tsx   Four selling points
+  ProblemCard.tsx       Problem framing + algae photo
+  ServicesCard.tsx      Flat-rate price list
+  HowItWorksCard.tsx    Three-step flow
+  BeforeAfterCard.tsx   Before/after comparison
+  TestimonialsCard.tsx  Customer quote
+  FinalCTACard.tsx      Value props, phone, booking circle
+  Footer.tsx            Links + copyright
+  Terms.tsx             Terms of service (/terms)
+```
+
+## Editing common things
+
+- **Booking URL** — `BOOKING_URL` in `src/components/BookingButton.tsx`. Change it once;
+  every button across the site follows.
+- **Prices** — the `services` array at the top of `src/components/ServicesCard.tsx`.
+  Also update the `hasOfferCatalog` block in `index.html` so search results stay accurate.
+- **Service area** — `Navbar2.tsx` (header strip), `Terms.tsx` (§9), and the
+  `areaServed` list in `index.html`.
+- **Brand colors / fonts** — the `@theme` block in `src/index.css`.
+- **Terms** — `src/components/Terms.tsx`. Bump `LAST_UPDATED` on material changes.
+
+## Deployment
+
+Pushing to `main` triggers a Vercel deploy. `npm run build` must pass first.
+
+## Image guidelines
+
+Photos from a phone are typically 5–6 MB, which is far too heavy to ship. Resize to
+~1200px on the long edge and export WebP (with a JPEG fallback) before committing —
+that lands around 500 KB with no visible quality loss at display size.

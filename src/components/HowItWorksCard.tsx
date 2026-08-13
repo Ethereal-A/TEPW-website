@@ -7,11 +7,11 @@ export function HowItWorksCard() {
       <div className="flex flex-col space-y-5">
         <div className="flex items-center gap-4">
            <div className="bg-gray-100 rounded-full w-8 h-8 flex items-center justify-center text-xs font-bold text-brand-navy shrink-0">1</div>
-           <span className="font-bold text-brand-navy text-sm tracking-tight uppercase">Quick Quote</span>
+           <span className="font-bold text-brand-navy text-sm tracking-tight uppercase">Book Online</span>
         </div>
         <div className="flex items-center gap-4">
            <div className="bg-gray-100 rounded-full w-8 h-8 flex items-center justify-center text-xs font-bold text-brand-navy shrink-0">2</div>
-           <span className="font-bold text-brand-navy text-sm tracking-tight uppercase">Schedule Service</span>
+           <span className="font-bold text-brand-navy text-sm tracking-tight uppercase">We Show Up</span>
         </div>
         <div className="flex items-center gap-4">
            <div className="bg-gray-100 rounded-full w-8 h-8 flex items-center justify-center text-xs font-bold text-brand-navy shrink-0">3</div>

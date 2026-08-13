@@ -6,3 +6,11 @@ coverage/
 *.log
 .env*
 !.env.example
+
+# Camera originals (5-6 MB each). Optimized web versions are committed instead:
+# public/images/walkway-before.{webp,jpg}, walkway-after.{webp,jpg}, half-and-half.{webp,jpg}
+# Keep the originals backed up outside the repo (Drive/Dropbox) — git is the wrong
+# place for camera masters, and anything in public/ also gets deployed to Vercel.
+public/images/Walkway_Before.jpg
+public/images/Walkway_After.jpg
+public/images/Half_and_Half.jpg

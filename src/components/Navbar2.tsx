@@ -6,9 +6,13 @@ export function Navbar2() {
     <nav className="w-full bg-white rounded-3xl shrink-0 border border-gray-100 shadow-sm flex items-center justify-between px-4 sm:px-6 py-4">
       {/* Logo block — "POWER WASHING" is now dominant, matching the flyer */}
       <div className="flex items-center gap-3">
-        <div className="bg-brand-navy text-white font-display font-bold italic px-3 py-1 rounded text-2xl flex items-center tracking-tight">
-          TEPW
-        </div>
+        <img
+          src="/images/logo-mark.png"
+          alt="Texas Express Power Washing"
+          width={512}
+          height={512}
+          className="h-11 w-11 sm:h-12 sm:w-12 shrink-0 object-contain"
+        />
         <div className="flex flex-col leading-none">
           <span className="font-sans font-semibold text-[11px] sm:text-[13px] uppercase tracking-wide text-brand-navy mb-0.5 sm:mb-1">
             Texas Express
@@ -23,7 +27,7 @@ export function Navbar2() {
       <div className="hidden md:flex items-center gap-5">
         <div className="text-right flex flex-col items-end">
           <span className="text-gray-400 font-bold text-[10px] uppercase tracking-widest">
-            Serving Charlotte NC
+            Sealy &middot; Katy &middot; Brookshire
           </span>
           <a
             href="tel:8323617856"

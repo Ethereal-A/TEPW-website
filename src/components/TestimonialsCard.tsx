@@ -8,8 +8,8 @@ export function TestimonialsCard() {
         "Texas Express completely transformed our patio and driveway. They showed up early, worked incredibly hard, and the concrete looks brighter than the day we bought the house. Highly recommend!"
       </p>
       <div className="flex flex-col items-center">
-        <span className="font-bold text-brand-navy mb-1">— Michael T.</span>
-        <span className="text-sm text-gray-500 uppercase tracking-widest">Houston, TX</span>
+        <span className="font-bold text-brand-navy mb-1">— Loraine Newman</span>
+        <span className="text-sm text-gray-500 uppercase tracking-widest">Sealy, TX</span>
       </div>
     </div>
   );

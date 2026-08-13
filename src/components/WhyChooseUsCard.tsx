@@ -15,7 +15,7 @@ const reasons = [
   },
   {
     title: 'LOCAL PRIDE',
-    desc: 'Texas-born reliability brought to Charlotte.'
+    desc: 'Family-owned and based right here in Sealy.'
   }
 ];
 
