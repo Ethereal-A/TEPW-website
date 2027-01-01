@@ -1,8 +1,9 @@
+import type { ReactNode } from 'react';
 import { ArrowLeft } from 'lucide-react';
 import { BookingButton } from './BookingButton';
 
 // Update this date whenever you make material changes to the terms.
-const LAST_UPDATED = 'August 2026';
+const LAST_UPDATED = 'January 2027';
 
 export function Terms() {
   return (
@@ -70,14 +71,13 @@ export function Terms() {
               within 7 days of service may incur a 5% late fee.
             </P>
             <P>
-              <strong>Pricing.</strong> Concrete cleaning is priced by the size of the area
-              being cleaned, which is why driveway and combo services are listed as a range.
-              Where you fall in that range is confirmed at booking based on the driveway size
-              you select, and the quoted price is what you pay for services performed under
-              standard conditions. Heavy staining requiring multiple passes, areas larger than
-              the range covers, or unusual conditions may require an on-site re-quote before
-              work begins. We will always discuss any pricing change with you before
-              proceeding, and you may decline and cancel at no charge at that point.
+              <strong>Pricing.</strong> Our listed concrete prices are flat rates for areas up
+              to the size shown with each service (for example, a standard driveway up to 500
+              sq ft), performed under standard conditions. Areas larger than the listed size,
+              heavy staining requiring multiple passes, or unusual conditions may require an
+              on-site re-quote before work begins. We will always discuss any pricing change
+              with you before proceeding, and you may decline and cancel at no charge at that
+              point.
             </P>
             <P>
               <strong>Promotional pricing.</strong> Seasonal discounts and promo codes apply
@@ -341,7 +341,7 @@ export function Terms() {
 }
 
 /** Reusable section wrapper for consistent heading styles. */
-function Section({ title, children }: { title: string; children: React.ReactNode }) {
+function Section({ title, children }: { title: string; children: ReactNode }) {
   return (
     <div className="mb-10">
       <h2
@@ -354,6 +354,6 @@ function Section({ title, children }: { title: string; children: React.ReactNode
 }
 
 /** Reusable paragraph with consistent legal-page typography. */
-function P({ children }: { children: React.ReactNode }) {
+function P({ children }: { children: ReactNode }) {
   return <p className="text-gray-700 leading-relaxed">{children}</p>;
 }

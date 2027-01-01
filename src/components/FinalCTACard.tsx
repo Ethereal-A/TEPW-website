@@ -1,6 +1,7 @@
 import { motion } from 'motion/react';
-import { Calendar, CheckCircle2, Phone } from 'lucide-react';
+import { Calendar, CheckCircle2, MessageSquare, Phone } from 'lucide-react';
 import { BOOKING_URL, BookingButton } from './BookingButton';
+import { PHONE_HREF, TEXT_HREF, trackContact } from '../contact';
 
 export function FinalCTACard() {
   return (
@@ -52,13 +53,21 @@ export function FinalCTACard() {
             Prefer to talk?
           </p>
           <a
-            href="tel:8323617856"
+            href={PHONE_HREF}
+            onClick={() => trackContact('call', 'final-cta')}
             className="inline-flex items-center gap-3 text-white hover:text-brand-light transition-colors group"
           >
             <Phone className="w-5 h-5" strokeWidth={2.5} />
             <span className="font-display text-2xl font-bold tracking-tight">
               832-361-7856
             </span>
+          </a>
+          <a
+            href={TEXT_HREF}
+            onClick={() => trackContact('text', 'final-cta')}
+            className="ml-6 inline-flex items-center gap-2 font-bold text-white hover:text-brand-light transition-colors"
+          >
+            <MessageSquare className="w-5 h-5" strokeWidth={2.5} /> Text us
           </a>
         </div>
 
@@ -92,6 +101,7 @@ export function FinalCTACard() {
           href={BOOKING_URL}
           target="_blank"
           rel="noopener noreferrer"
+          onClick={() => trackContact('book', 'final-cta-circle')}
           whileHover={{ scale: 1.05 }}
           whileTap={{ scale: 0.97 }}
           transition={{ type: 'spring', stiffness: 400, damping: 25 }}

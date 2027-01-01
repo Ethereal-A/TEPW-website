@@ -1,5 +1,6 @@
 import React from 'react';
 import { BookingButton } from './BookingButton';
+import { PHONE_HREF, trackContact } from '../contact';
 
 export function Navbar2() {
   return (
@@ -30,7 +31,8 @@ export function Navbar2() {
             Austin &middot; Washington &middot; Waller Co.
           </span>
           <a
-            href="tel:8323617856"
+            href={PHONE_HREF}
+            onClick={() => trackContact('call', 'navbar')}
             className="text-brand-navy font-bold text-xl hover:text-brand-red transition-colors font-display tracking-tight"
           >
             832-361-7856

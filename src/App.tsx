@@ -10,6 +10,9 @@ import { TestimonialsCard } from './components/TestimonialsCard';
 import { FinalCTACard } from './components/FinalCTACard';
 import { Footer } from './components/Footer';
 import { Terms } from './components/Terms';
+import { QuoteCard } from './components/QuoteCard';
+import { FAQCard } from './components/FAQCard';
+import { MobileContactBar } from './components/MobileContactBar';
 
 export default function App() {
   // Simple client-side routing. Tracks the current pathname.
@@ -46,6 +49,9 @@ export default function App() {
            </div>
         </div>
         
+        {/* Proof, right after the headline */}
+        <BeforeAfterCard />
+
         {/* Bento Grid Middle Layer */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4">
            <div className="lg:col-span-1">
@@ -59,11 +65,9 @@ export default function App() {
            </div>
         </div>
 
-        {/* Reviews and Images Layer */}
-        <div className="grid grid-cols-1 lg:grid-cols-2 gap-4">
-           <BeforeAfterCard />
-           <TestimonialsCard />
-        </div>
+        <TestimonialsCard />
+        <QuoteCard />
+        <FAQCard />
 
         {/* Final CTA Layer */}
         <div className="mb-4">
@@ -72,6 +76,9 @@ export default function App() {
 
         <Footer />
       </div>
+      {/* Spacer keeps the footer clear of the pinned phone bar */}
+      <div className="h-20 md:hidden" />
+      <MobileContactBar />
     </div>
   );
 }

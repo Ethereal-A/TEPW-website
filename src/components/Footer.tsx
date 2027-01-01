@@ -1,4 +1,5 @@
 import { BOOKING_URL } from './BookingButton';
+import { PHONE_HREF, trackContact } from '../contact';
 
 export function Footer() {
   return (
@@ -9,13 +10,15 @@ export function Footer() {
             href={BOOKING_URL}
             target="_blank"
             rel="noopener noreferrer"
+            onClick={() => trackContact('book', 'footer')}
             className="hover:text-brand-navy transition-colors"
           >
             Book Online
           </a>
           <span aria-hidden="true">&bull;</span>
           <a
-            href="tel:8323617856"
+            href={PHONE_HREF}
+            onClick={() => trackContact('call', 'footer')}
             className="hover:text-brand-navy transition-colors"
           >
             Call (832) 361-7856

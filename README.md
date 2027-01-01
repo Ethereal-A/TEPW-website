@@ -50,7 +50,10 @@ src/components/
   HeroCard.tsx          Headline + primary CTA
   WhyChooseUsCard.tsx   Four selling points
   ProblemCard.tsx       Problem framing + algae photo
-  ServicesCard.tsx      Flat-rate price list
+  ServicesCard.tsx      Price list (must match Setmore)
+  QuoteCard.tsx         Free-quote form; opens the visitor's text/email app
+  FAQCard.tsx           Common questions (keep in step with Terms.tsx)
+  MobileContactBar.tsx  Call / Text / Book bar on phones
   HowItWorksCard.tsx    Three-step flow
   BeforeAfterCard.tsx   Before/after comparison
   TestimonialsCard.tsx  Customer quote

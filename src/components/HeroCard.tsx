@@ -1,5 +1,6 @@
 import { CheckCircle2, ArrowRight } from 'lucide-react';
 import { BookingButton } from './BookingButton';
+import { PHONE_DISPLAY, PHONE_HREF, trackContact } from '../contact';
 
 export function HeroCard() {
   return (
@@ -25,10 +26,26 @@ export function HeroCard() {
           Professional exterior cleaning that restores your property's value in hours. Book online in under 60 seconds — pick your service, pick your time, done.
         </p>
 
-        {/* Single primary CTA */}
-        <div className="mb-6">
+        {/* Book, or get a quote for the services that need one */}
+        <div className="mb-6 flex flex-wrap items-center gap-3">
           <BookingButton size="lg" source="hero-primary" label="Book Online" />
+          <a
+            href="#quote"
+            className="inline-flex items-center justify-center rounded-lg border-2 border-brand-navy px-6 py-3.5 text-lg font-semibold text-brand-navy hover:bg-brand-navy hover:text-white transition-colors"
+          >
+            Get a Free Quote
+          </a>
         </div>
+        <p className="text-gray-600 mb-6">
+          Rather talk? Call or text{' '}
+          <a
+            href={PHONE_HREF}
+            onClick={() => trackContact('call', 'hero')}
+            className="font-bold text-brand-navy hover:text-brand-red whitespace-nowrap"
+          >
+            {PHONE_DISPLAY}
+          </a>
+        </p>
 
         {/* Tertiary link: proof */}
         <a
@@ -42,7 +59,7 @@ export function HeroCard() {
         <div className="flex flex-wrap gap-8 text-sm font-bold text-gray-500 uppercase tracking-widest">
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-5 h-5 text-green-500 fill-green-500/10" />
-            5-Star Local Service
+            Satisfaction Guaranteed
           </div>
           <div className="flex items-center gap-2">
             <CheckCircle2 className="w-5 h-5 text-green-500 fill-green-500/10" />

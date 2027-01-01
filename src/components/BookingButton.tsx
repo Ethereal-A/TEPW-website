@@ -1,6 +1,7 @@
 import React from 'react';
 import { motion } from 'motion/react';
 import { Calendar, ArrowRight } from 'lucide-react';
+import { trackContact } from '../contact';
 
 // Single source of truth for your booking URL.
 // Change it here once and every button across the site updates.
@@ -32,13 +33,7 @@ export const BookingButton: React.FC<BookingButtonProps> = ({
   className = '',
   source = 'unknown',
 }) => {
-  const handleClick = () => {
-    // Lightweight analytics hook — logs which button was clicked.
-    // Later, swap this for Google Analytics, Plausible, or PostHog.
-    if (typeof window !== 'undefined') {
-      console.log('[BookingButton] Clicked from:', source);
-    }
-  };
+  const handleClick = () => trackContact('book', source);
 
   const sizeClasses = {
     sm: 'px-4 py-2 text-sm gap-1.5',
