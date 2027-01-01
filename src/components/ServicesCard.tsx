@@ -5,7 +5,7 @@ import { BOOKING_URL } from './BookingButton';
 const services = [
   { name: 'Driveway Cleaning', note: 'Up to 500 sq ft', price: '$50' },
   { name: 'Driveway + Sidewalk', note: 'Adds up to 200 sq ft of walkway', price: '$75' },
-  { name: 'Extended Concrete', note: '3-car driveway, or driveway + sidewalk + patio, up to 900 sq ft', price: '$150' },
+  { name: 'Extended Concrete', note: '3-car driveway, or driveway + sidewalk + patio, up to 1,000 sq ft', price: '$150' },
   { name: 'Curb Appeal Package', note: 'Driveway + sidewalk + soft-washed house front', price: '$199' },
   { name: 'House Soft Wash', note: 'Free quote', price: 'From $299' },
   { name: 'Deck, Fence & Patio', note: 'Free quote', price: 'From $119' }
